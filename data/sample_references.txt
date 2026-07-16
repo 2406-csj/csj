@@ -1,0 +1,9 @@
+张明, 李华. 基于BERT的中文情感分析研究[J]. 计算机应用研究, 2023, 40(3): 456-462.
+
+Liu B. A Survey of Aspect-Based Sentiment Analysis[EB/OL]. (2023-06-15)[2024-03-01]. https://arxiv.org/abs/2306.12345.
+
+王强, 赵红, 孙丽. 基于Prompt Learning的小样本文本情感分类[J]. 中文信息学报, 2024, 38(1): 78-89.
+
+Devlin J, Chang M W, Lee K, et al. BERT: Pre-training of deep bidirectional transformers for language understanding[C]//Proceedings of NAACL-HLT. Minneapolis, 2019: 4171-4186.
+
+张伟. 自然语言处理实战[M]. 北京: 电子工业出版社, 2022.
